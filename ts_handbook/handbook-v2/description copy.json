@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "dc:title": "TypeScript Handbook",
+    "dc:creator": "Microsoft Corporation",
+    "dc:language": "en-US",
+    "dc:identifier": "typescript-handbook",
+    "dc:source": "https://github.com/microsoft/TypeScript-Website",
+    "meta": "",
+    "dc:date": "2026-03-06",
+    "dc:publisher": "",
+    "dc:contributor": "",
+    "dc:rights": "",
+    "dc:description": "",
+    "dc:subject": ""
+  },
+  "cover_image": "cover.png",
+  "default_css": ["code_styles.css", "general.css"],
+  "chapters": [
+    { "markdown": "The Handbook.md", "css": "" },
+    { "markdown": "Basics.md", "css": "" },
+    { "markdown": "Everyday Types.md", "css": "" },
+    { "markdown": "Narrowing.md", "css": "" },
+    { "markdown": "More on Functions.md", "css": "" },
+    { "markdown": "Object Types.md", "css": "" },
+    {
+      "title": "Type Manipulation",
+      "chronological": true,
+      "items": [
+        {
+          "markdown": "Type Manipulation/_Creating Types from Types.md",
+          "css": ""
+        },
+        { "markdown": "Type Manipulation/Generics.md", "css": "" },
+        { "markdown": "Type Manipulation/Keyof Type Operator.md", "css": "" },
+        { "markdown": "Type Manipulation/Typeof Type Operator.md", "css": "" },
+        { "markdown": "Type Manipulation/Indexed Access Types.md", "css": "" },
+        { "markdown": "Type Manipulation/Conditional Types.md", "css": "" },
+        { "markdown": "Type Manipulation/Mapped Types.md", "css": "" },
+        { "markdown": "Type Manipulation/Template Literal Types.md", "css": "" }
+      ]
+    },
+    { "markdown": "Classes.md", "css": "" },
+    { "markdown": "Modules.md", "css": "" }
+  ]
+}

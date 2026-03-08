@@ -210,7 +210,10 @@ def get_chapter_XML(md_filename,css_filenames):
 
     with open(os.path.join(work_dir,md_filename),"r",encoding="utf-8") as f:
         markdown_data = f.read()
-    html_text = markdown.markdown(markdown_data,
+    
+    markdown_escaped = markdown.util.code_escape(markdown_data)
+
+    html_text = markdown.markdown(markdown_escaped,
                                   extensions=["codehilite","tables","fenced_code","footnotes"],
                                   extension_configs={"codehilite":{"guess_lang":False}}
                                   )

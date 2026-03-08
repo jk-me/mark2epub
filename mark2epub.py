@@ -290,6 +290,7 @@ if __name__ == "__main__":
 
             chapter_data = get_chapter_XML(chapter_md_filename,chapter_css_filenames)
             myZipFile.writestr("OPS/s{:05d}-{}.xhtml".format(i,chapter_md_filename.split(".")[0]),
+                               
                                chapter_data.encode('utf-8'),
                                zipfile.ZIP_DEFLATED)
 
